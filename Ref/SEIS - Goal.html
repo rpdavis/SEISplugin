@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)https://www.seis.org/forms/1421198/40145151/state/goals2/a/form?id=239013687 -->
+<html lang="en" data-ng-app="app" class="ng-scope"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style type="text/css">@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}</style>
+    
+    <title data-ng-bind="title" class="ng-binding">SEIS -  Goal</title>
+    <style>
+        /* This helps the ng-show/ng-hide animations start at the right place. */
+
+        /* Since Angular has this but needs to load, this gives us the class early. */
+
+        .ng-hide {
+            display: none !important;
+        }
+    </style>
+    <!--<base href="/">--><base href=".">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="https://www.seis.org/images/favicon.png">
+    <link rel="stylesheet" type="text/css" href="./SEIS - Goal_files/css">
+    <link rel="stylesheet" href="./SEIS - Goal_files/lib-836549f3ed.css">
+
+    <link rel="stylesheet" href="./SEIS - Goal_files/dataTables.bootstrap.css">
+
+    <link rel="stylesheet" href="./SEIS - Goal_files/app-302b3b9e42.css">
+
+    <script src="./SEIS - Goal_files/184459588856717" async=""></script><script async="" src="./SEIS - Goal_files/fbevents.js"></script><script src="./SEIS - Goal_files/widget.js"></script>
+<style></style><script src="./SEIS - Goal_files/ai.2.min.js"></script><style type="text/css">.sticky-left-pos {left:1134px;overflow-x: hidden;}</style></head>
+
+<body>
+    <!-- ngInclude: 'app/layout/layout.html' --><div id="page-container" ng-include="&#39;app/layout/layout.html&#39;" class="ng-scope" style=""><div ng-controller="LayoutController as vm" class="not-responsive" style="">
+	<div id="mobile-nav">
+		<button class="hamburger hamburger--collapse mobile-nav-burger pull-right" type="button" aria-label="Toggle navigation">
+			<span class="hamburger-box">
+				<span class="hamburger-inner"></span>
+			</span>
+		</button>
+		<ul>
+			<li><a ui-sref="home" href="https://www.seis.org/">Home</a></li>
+			<li><a ui-sref="contact" href="https://www.seis.org/contact">Contact Us</a></li>
+			<li><a ui-sref="login" href="https://www.seis.org/login">Login</a></li>
+		</ul>
+		<div class="social-media-icons ng-hide" ng-hide="vm.isLoggedIn" style="">
+			<a href="https://www.facebook.com/SEIS.org" target="_blank" title="SEIS Facebook"><i class="fa fa-facebook" aria-hidden="true"></i>
+				<span class="sr-only">SEIS Facebook</span>
+			</a>
+			<a href="http://www.twitter.com/CodeStackSJ" target="_blank" title="SEIS Twitter"><i class="fa fa-twitter" aria-hidden="true"></i>
+				<span class="sr-only">SEIS Twitter</span>
+			</a>
+			<a href="http://www.instagram.com/CodeStackSJ" target="_blank" title="SEIS Instagram"><i class="fa fa-instagram" aria-hidden="true"></i>
+				<span class="sr-only">SEIS Instagram</span>
+			</a>
+			<a href="http://www.youtube.com/CodeStackSJ" target="_blank" title="SEIS YouTube"><i class="fa fa-youtube" aria-hidden="true"></i>
+				<span class="sr-only">SEIS YouTube</span>
+			</a>
+		</div>
+	</div>
+	<div class="main-content-wrap">
+		<div data-ng-show="vm.systemAlert" class="hidden-print system-notification ng-hide" id="systemNotification">
+			<span data-ng-bind-html="vm.systemAlert.message" class="ng-binding"></span>
+		</div>
+		<header id="header" class="production"> 
+			<a class="skip-link" href="https://www.seis.org/#main-view">Skip to content</a>	
+			<div class="header-container hidden-print container-fluid" style="">
+				<div style="flex: 1;">
+					<!-- tab index must be set to 0 to allow keyboard navigation to these icons, alternative is to correctly set tab index for every single element in SEIS -->
+					<!-- ngIf: !vm.isLoggedIn -->
+					<!-- ngIf: vm.isLoggedIn --><a class="main-logo ng-scope" href="https://www.seis.org/dashboard" tabindex="0" ng-if="vm.isLoggedIn" style="">
+						<img alt="Special Education Information System" src="./SEIS - Goal_files/logo.svg">
+						<span class="sr-only" style="background-color: #1D581D; color: #ffffff;">Dashboard</span>
+					</a><!-- end ngIf: vm.isLoggedIn -->
+					<!-- ngIf: vm.environment === 'feature' -->
+				</div>
+				<div class="header-actions" id="topIcons" ng-show="vm.isLoggedIn" style="">
+					<div class="action-icon">
+						<a href="https://www.seis.org/messages/inbox" tabindex="0" uib-tooltip="Message Center" tooltip-append-to-body="true">
+							<i class="fa fa-envelope topIcons fa-inverse" aria-hidden="true"></i>
+							<span class="sr-only" style="background-color: transparent; color: #ffffff;">Message Center</span>
+						</a>
+						<span style="background-color: rgb(219, 46, 15);" class="badge badge-notify ng-binding" ng-show="vm.messageCount" ng-bind="vm.messageCount">51</span>
+					</div>
+					<div class="action-icon">
+						<a href="https://www.seis.org/recycle" tabindex="0" uib-tooltip="Recycle Bin" tooltip-append-to-body="true">
+							<i class="fa fa-recycle topIcons fa-inverse" aria-hidden="true"></i>
+							<span class="sr-only" style="background-color: transparent; color: #ffffff;">Recycle Bin</span>
+						</a>
+						<span style="background-color: rgb(219, 46, 15);" class="badge badge-notify ng-binding" ng-bind="vm.recycleBin" ng-show="vm.recycleBin &gt; 0">3</span>
+					</div>
+					<div class="action-icon">
+						<a href="javascript:void(0)" tabindex="0" ng-click="vm.showPrintQueue()" uib-tooltip="Print Queue" tooltip-append-to-body="true" style="color: #ffffff;">
+							<i class="fa fa-print topIcons fa-inverse" aria-hidden="true"></i>
+							<span class="sr-only" style="background-color: transparent; color: #ffffff;">Print Queue</span>
+						</a>
+						<span style="background-color: #DB2E0F;" class="badge badge-notify ng-binding ng-hide" ng-show="vm.printJobCount &gt; 0" ng-bind="vm.printJobCount">0</span>
+					</div>
+					<!-- ngIf: vm.user --><div ng-if="vm.user" class="user-dropdown dropdown ng-scope" style="">
+						<i class="fa fa-user" aria-hidden="true"></i>
+						<a href="https://www.seis.org/#" tabindex="0" class="dropdown-toggle" data-toggle="dropdown">
+							<span class="user-name ng-binding">
+								Ryan Davis
+								<b class="caret"></b>
+							</span>
+							<span class="sr-only" style="background-color: #1D581D; color: #ffffff;">Profile</span>
+
+						</a>
+						<ul class="dropdown-menu dropdown-menu-right" style="min-width: 100%;">
+							<li class="dropdown">
+								<a href="https://www.seis.org/profile" ng-switch="vm.user.LevelOfUser" ui-sref="profile" ui-sref-opts="{ reload: true }" uib-tooltip="Manage Profile" tooltip-append-to-body="true">
+									<span class="bold ng-binding" ng-class="{&#39;text-uppercase&#39;: vm.user.LevelOfUser == &#39;Selpa&#39;}">
+										Provider
+									</span> - 
+									<!-- ngSwitchWhen: Selpa -->
+									<!-- ngSwitchWhen: District -->
+									<!-- ngSwitchWhen: School Site -->
+									<!-- ngSwitchWhen: Teacher --><span ng-switch-when="Teacher" class="ng-binding ng-scope">
+										Vacaville Unified - Resource Specialist
+									</span><!-- end ngSwitchWhen: -->
+								</a>
+							</li>
+							<!-- ngIf: vm.linkedAccounts.length > 0 -->
+							<!-- ngRepeat: linked in vm.linkedAccounts -->
+							
+						</ul>
+					</div><!-- end ngIf: vm.user -->
+					<!-- <div ng-if="vm.user" class="user-dropdown dropdown">
+						<i class="fa fa-user" aria-hidden="true"></i>
+						<span class="user-name">
+							{{vm.user.Name}}
+						</span>
+						<ul class="dropdown-menu dropdown-menu-right" style="min-width: 100%;">
+							<li data-ng-if="!vm.isDemo">
+								<a ui-sref="profile" ui-sref-opts="{ reload: true }">Manage Profile</a>
+							</li>
+							<li ng-if="vm.user.LevelOfUser">
+								<a href="javascript:void(0);">{{vm.user.LevelOfUser}}</a>
+							</li>
+							<li ng-if="vm.user.LevelOfUser == 'Teacher'">
+								<a href="javascript:void(0);">{{vm.user.ProviderType}}</a>
+							</li>
+							<li ng-if="vm.user.SelpaName">
+								<a href="javascript:void(0);">{{vm.user.SelpaName}}</a>
+							</li>
+							<li ng-if="vm.user.District">
+								<a href="javascript:void(0);">{{vm.user.District}}</a>
+							</li>
+							
+							<li ng-if="vm.schools.length > 0" class="divider"></li>
+							<li ng-if="vm.schools.length > 0" class="dropdown-header">School Access</li>
+							<li ng-if="vm.schools.length > 0" ng-repeat="school in vm.schools">
+								<a href="javascript:void(0);">{{school.School}}</a>
+							</li>
+							<li ng-if="vm.linkedAccounts.length > 0" class="divider"></li>
+							<li ng-repeat="linked in vm.linkedAccounts | limitTo:20">
+								<a ng-click="vm.loginAs(linked)">{{linked.UserName}}</a></li>
+							</li>
+						</ul>
+					</div> -->
+			</div>
+			<div class="social-media-icons pull-right ng-hide" ng-hide="vm.isLoggedIn" style="">
+				<a href="https://www.facebook.com/SEIS.org" target="_blank" title="SEIS Facebook"><i class="fa fa-facebook" aria-hidden="true"></i>
+					<span class="sr-only" style="background-color: #2D862D; color: #ffffff;">SEIS Facebook</span>
+				</a>
+				<a href="http://www.twitter.com/CodeStackSJ" target="_blank" title="SEIS Twitter"><i class="fa fa-twitter" aria-hidden="true"></i>
+					<span class="sr-only" style="background-color: #2D862D; color: #ffffff;">SEIS Twitter</span>
+				</a>
+			<a href="http://www.instagram.com/CodeStackSJ" target="_blank" title="SEIS Instagram"><i class="fa fa-instagram" aria-hidden="true"></i>
+				<span class="sr-only" style="background-color: #2D862D; color: #ffffff;">SEIS Instagram</span>
+			</a>
+				<a href="http://www.youtube.com/CodeStackSJ" target="_blank" title="SEIS YouTube"><i class="fa fa-youtube" aria-hidden="true"></i>
+					<span class="sr-only" style="background-color: #2D862D; color: #ffffff;">SEIS YouTube</span>
+				</a>
+			</div>
+		</div></header>
+		<!-- ngInclude: 'app/layout/menu.html' --><div ng-include="&#39;app/layout/menu.html&#39;" class="hidden-print ng-scope" style=""><div class="navbar navbar-default ng-scope" ng-controller="MenuController as vm" ng-show="vm.isLoggedIn &amp;&amp; vm.signedTermsOfUse" style="">
+    <div class="container-fluid" id="menu-container">
+        <!-- <div class="navbar-header">
+            <button class="navbar-toggle" type="button" data-toggle="collapse" data-target="#navbar-main">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div> -->
+        <div class="navbar" style="margin-left:-15px; padding-left: 0" id="navbar-main">
+            <ul class="nav navbar-nav">
+                <li>
+                    <a ui-sref="dashboard" ui-sref-opts="{ reload: true }" title="Home" style="font-size: 22px;" href="https://www.seis.org/dashboard">
+                        <i class="fa fa-home"></i>
+						<span class="sr-only">Home</span>
+                    </a>
+				</li>
+                <li class="dropdown">
+                    <a href="https://www.seis.org/#" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">Students
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a ui-sref="ieps/search" ui-sref-opts="{ reload: true }" href="https://www.seis.org/ieps">Student IEPs</a>
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser != 'Teacher' -->
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser === 'Teacher' --><a ui-sref="caseload" ng-if="vm.user.LevelOfUser === &#39;Teacher&#39;" ui-sref-opts="{ reload: true }" class="ng-scope" href="https://www.seis.org/caseload" style="">Caseload</a><!-- end ngIf: vm.user.LevelOfUser === 'Teacher' -->
+                        </li>
+                        <li class="divider"></li>
+                        <li><a ui-sref="search/new/2({ searchID: 14063 })" ui-sref-opts="{ reload: true }" href="https://www.seis.org/search/new-search?searchID=14063">Eligible Students</a></li>
+                        <li><a ui-sref="search/new/2({ searchID: 14075 })" ui-sref-opts="{ reload: true }" href="https://www.seis.org/search/new-search?searchID=14075">Pending Students</a></li>
+                        <!-- ngIf: vm.user.LevelOfUser !== 'Teacher' -->
+                        <li><!-- ngIf: vm.user.LevelOfUser !== 'Teacher' --></li>
+                        <li><!-- ngIf: vm.user.LevelOfUser !== 'Teacher' --></li>
+                        <li><!-- ngIf: vm.user.LevelOfUser !== 'Teacher' --></li>
+                        <li><a ui-sref="search/new/2({ searchID: 15122 })" ui-sref-opts="{ reload: true }" href="https://www.seis.org/search/new-search?searchID=15122">IEP Dates</a></li>
+                        <li>
+                            <a ui-sref="ieps/bulkprint/iep" ui-sref-opts="{ reload: true }" href="https://www.seis.org/ieps/bulk">Bulk Print IEPs</a>
+                        </li>
+                        <li>
+                            <a ui-sref="ieps/bulkprint/progress" ui-sref-opts="{ reload: true }" href="https://www.seis.org/progress/bulk">Bulk Print PRs</a>
+                        </li>
+                        <li class="divider"></li>
+                        <li>
+                            <!-- ngIf: vm.userContext.hasPermission(2) -->
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser === 'Teacher' || vm.user.LevelOfUser === 'School Site' --><a ui-sref="change/student/request" ui-sref-opts="{ reload: true }" ng-if="vm.user.LevelOfUser === &#39;Teacher&#39; || vm.user.LevelOfUser === &#39;School Site&#39;" class="ng-scope" href="https://www.seis.org/change/form/" style="">Student
+                                Change Form</a><!-- end ngIf: vm.user.LevelOfUser === 'Teacher' || vm.user.LevelOfUser === 'School Site' -->
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser == 'Teacher' --><a ui-sref="students.add" ui-sref-opts="{ reload: true }" ng-if="vm.user.LevelOfUser == &#39;Teacher&#39;" class="ng-scope" href="https://www.seis.org/students/add" style="">Add
+                                Student Form</a><!-- end ngIf: vm.user.LevelOfUser == 'Teacher' -->
+                        </li><li>
+                            <!-- ngIf: !vm.userContext.hasPermission(2) && vm.user.LevelOfUser == 'School Site' -->
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser !== 'Teacher' -->
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown" id="custom-search">
+                    <a href="https://www.seis.org/#" class="dropdown-toggle" data-toggle="dropdown">Searches
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu" role="menu">
+    <li id="newSearch"><a href="https://www.seis.org/search/new/searchID=" role="menuitem" tabindex="0" ui-sref="search/new" ui-sref-opts="{ reload: true }">New Search</a></li>
+    <li id="customSearches" class="dropdown dropdown-submenu">
+        <a href="https://www.seis.org/#" role="menuitem" tabindex="0" aria-haspopup="true" aria-expanded="false" class="dropdown-toggle" data-toggle="dropdown">My Custom Searches</a>
+        <ul class="dropdown-menu" role="menu">
+            <li id="uncategorizedSearches" class="dropdown dropdown-submenu" aria-haspopup="true">
+                <a href="https://www.seis.org/#" role="menuitem" tabindex="0" aria-haspopup="true" aria-expanded="false" class="dropdown-toggle" data-toggle="dropdown">Uncategorized searches</a>
+                <ul class="dropdown-menu" ng-attr-role="{{vm.noCategory.length ? &#39;menu&#39; : &#39;presentation&#39;}}" role="presentation">
+                    <!-- ngRepeat: item in vm.noCategory -->
+                </ul>
+            </li>
+            <!-- ngRepeat: category in vm.categories track by $index -->
+        </ul>
+    </li>
+    <li id="sharedSearches" class="dropdown dropdown-submenu">
+        <a href="https://www.seis.org/#" role="menuitem" tabindex="0" aria-haspopup="true" aria-expanded="false" class="dropdown-toggle" data-toggle="dropdown">Shared Searches</a>
+        <ul class="dropdown-menu" ng-attr-role="{{vm.sharedSearches.length ? &#39;menu&#39; : &#39;presentation&#39;}}" role="menu">
+            <!-- ngRepeat: item in vm.sharedSearches --><li ng-repeat="item in vm.sharedSearches" class="ng-scope" style="">
+                <a href="https://www.seis.org/search/new-search?searchID=3125047" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">*Principal Markham</a>
+            </li><!-- end ngRepeat: item in vm.sharedSearches --><li ng-repeat="item in vm.sharedSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=3125062" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">*Principal Markham</a>
+            </li><!-- end ngRepeat: item in vm.sharedSearches --><li ng-repeat="item in vm.sharedSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=11666377" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Crossing District Lines Fairfield-Suisun USD</a>
+            </li><!-- end ngRepeat: item in vm.sharedSearches --><li ng-repeat="item in vm.sharedSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=12254672" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Home School Students (not eligible for ISP) (parents were notified how to reach out to access FAPE)</a>
+            </li><!-- end ngRepeat: item in vm.sharedSearches --><li ng-repeat="item in vm.sharedSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=3125081" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Principal Markham</a>
+            </li><!-- end ngRepeat: item in vm.sharedSearches -->
+        </ul>
+    </li>
+    <li id="seisSearches" class="dropdown dropdown-submenu" ng-hide="vm.seisSearches.length == 0">
+        <a href="https://www.seis.org/#" role="menuitem" tabindex="0" aria-haspopup="true" aria-expanded="false" class="dropdown-toggle" data-toggle="dropdown">SEIS Searches</a>
+        <ul class="dropdown-menu" ng-attr-role="{{vm.seisSearches.length ? &#39;menu&#39; : &#39;presentation&#39;}}" role="menu">
+            <!-- ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope" style="">
+                <a href="https://www.seis.org/search/new-search?searchID=10706486" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Alternate ELPAC - Supports and Accommodations</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=10372369" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">DRDP Fall 2025</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=10706389" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">DRDP Spring 2025</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=10372284" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">ELPAC Testing - Participation and Accommodations</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=12907833" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Next Meeting Dates</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=12907878" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">NPS Students</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=12907923" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Pending Students</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=12909054" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Private School Students</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=10371940" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Program Setting (5-22) - PLAN0619F1/PLAN0389F1</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=10372023" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">SBAC Testing - Participation and Accommodations</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=10371850" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Students Marked DNR</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches --><li ng-repeat="item in vm.seisSearches" class="ng-scope">
+                <a href="https://www.seis.org/search/new-search?searchID=12909040" role="menuitem" tabindex="0" ui-sref="search/new/2({searchID:item.SearchID})" ui-sref-opts="{ reload: true }" class="ng-binding">Transition Goals and Services</a>
+            </li><!-- end ngRepeat: item in vm.seisSearches -->
+        </ul>
+    </li>
+    <li class="divider"></li>
+    <!-- ngRepeat: pinnedSearch in vm.pinnedSearches | limitTo:20 -->
+<style type="text/css">li.dropdown-submenu ul.dropdown-menu li a:focus,li.dropdown-submenu > a.dropdown-toggle:focus {    background-color: #272727;    border: 1px solid white;}</style></ul>
+                </li>
+                <!-- ngIf: (vm.user.LevelOfUser == 'District' || vm.user.LevelOfUser == 'Selpa') && (vm.userContext.hasPermission(9) || vm.userContext.hasPermission(48) || vm.userContext.hasPermission(61)) -->
+                <li class="dropdown">
+                    <a href="https://www.seis.org/#" class="dropdown-toggle" data-toggle="dropdown">Reports
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a ng-click="vm.redirectToAttendanceRegister()">Attendance Register</a>
+                        </li>
+                        <li>
+                            <a ui-sref="reports/comparison" ui-sref-opts="{ reload: true }" href="https://www.seis.org/reports/comparison">Comparison Reports</a>
+                        </li>
+                        <!-- ngIf: vm.user.LevelOfUser == 'Selpa' || vm.user.LevelOfUser == 'District' -->
+                        <!-- <li>
+                            <a ui-sref="reports/dlay" ui-sref-opts="{ reload: true }">DLAY Report</a>
+                        </li> -->
+                        <li>
+                            <a ui-sref="drdp/list({studentId:null})" ui-sref-opts="{ reload: true }" href="https://www.seis.org/drdps">DRDP Reports</a>
+                        </li>
+                        <li>
+                            <a ui-sref="reports/duplicate/services" ui-sref-opts="{ reload: true }" href="https://www.seis.org/reports/duplicate/services">Duplicate Services Report</a>
+                        </li>
+                        <li>
+                            <a ui-sref="reports/elpac" ui-sref-opts="{ reload: true }" href="https://www.seis.org/reports/elpac">ELPAC Report</a>
+                        </li>
+                        <!-- ngIf: vm.user.LevelOfUser == 'Selpa' || vm.user.LevelOfUser == 'District' -->
+                        <!-- ngIf: vm.user.LevelOfUser == 'Selpa' || vm.user.LevelOfUser == 'District' -->
+                        <!-- ngIf: vm.user.LevelOfUser == 'District' -->
+                        <li>
+                            <a ui-sref="reports/supplementaryaidsreport" ui-sref-opts="{ reload: true }" href="https://www.seis.org/reports/supplementaryaidsreport">Supplementary Aids Report</a>
+                        </li>
+                        <!-- <li>
+                            <a ui-sref="reports/tomsinterim" ui-sref-opts="{ reload: true }">TOMS Interim Assessments</a>
+                        </li> -->
+                        <li>
+                            <a ui-sref="reports/toms" ui-sref-opts="{ reload: true }" href="https://www.seis.org/reports/toms">TOMS Summative Assessments</a>
+                        </li>
+                        <li>
+                            <a ui-sref="reports/transportation" ui-sref-opts="{ reload: true }" href="https://www.seis.org/reports/transportation">Transportation Report</a>
+						            </li>
+						            <!-- <li>
+                            <a ui-sref="reports/pendingplantypereport" ui-sref-opts="{ reload: true }" ng-if="vm.canAccessPending300Report">Pending Plan Type 300 Students</a>
+                        </li> -->
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="https://www.seis.org/#" class="dropdown-toggle" data-toggle="dropdown">Goals
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser == 'Selpa' -->
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser == 'Selpa' -->
+                        </li>
+                        <li>
+                            <a ui-sref="goals.search" ui-sref-opts="{ reload: true }" href="https://www.seis.org/goals/search">Search Goal Banks</a>
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser == 'Teacher' --><a ui-sref="goals.goalbank/manage" ui-sref-opts="{ reload: true }" data-ng-if="vm.user.LevelOfUser == &#39;Teacher&#39;" class="ng-scope" href="https://www.seis.org/goals/goalbanks/mygoalbank" style="">Manage
+                                My Goal Bank</a><!-- end ngIf: vm.user.LevelOfUser == 'Teacher' -->
+                        </li>
+                        <li>
+                            <a ui-sref="reports/goals" ui-sref-opts="{ reload: true }" ng-hide="vm.user.LevelOfUser == &#39;Selpa&#39;" href="https://www.seis.org/reports/goals" class="">Student Goals Report</a>
+                        </li>
+                        <li>
+                            <!-- ngIf: vm.user.LevelOfUser == 'Teacher' --><a ui-sref="reports/goaltracker" ui-sref-opts="{ reload: true }" data-ng-if="vm.user.LevelOfUser == &#39;Teacher&#39;" class="ng-scope" href="https://www.seis.org/reports/goaltracker" style="">Goal Tracker Report</a><!-- end ngIf: vm.user.LevelOfUser == 'Teacher' -->
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="https://www.seis.org/#" class="dropdown-toggle" data-toggle="dropdown">Reference
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a ui-sref="documentlibrary" ui-sref-opts="{ reload: true }" href="https://www.seis.org/documentlibrary">Document Library</a>
+                        </li>
+                    </ul>
+                </li>
+                <!-- ngIf: vm.hasAdminPermission && vm.user.LevelOfUser !== 'Teacher' || vm.user.LevelOfUser === 'School Site' && vm.userContext.hasPermission(1) -->
+                <!-- ngIf: vm.userContext.hasPermission(38) --><li class="dropdown ng-scope" ng-if="vm.userContext.hasPermission(38)" style="">
+                    <a href="https://www.seis.org/#" class="dropdown-toggle" data-toggle="dropdown">Service Tracker
+                        <b class="caret"></b>
+                    </a>
+                    <!-- ngIf: !vm.user.IsProvidingServices && vm.user.LevelOfUser !== 'Teacher' -->
+                    <!-- ngIf: vm.user.IsProvidingServices || vm.user.LevelOfUser === 'Teacher' --><ul class="dropdown-menu ng-scope" ng-if="vm.user.IsProvidingServices || vm.user.LevelOfUser === &#39;Teacher&#39;">
+                        <li>
+                            <a ui-sref="servicetracker/deliveries({ providerId: vm.user.UserID, type: 1 })" ui-sref-opts="{ reload: true }" href="https://www.seis.org/servicetracker/deliveries?providerId=427104&amp;type=1">Delivery</a>
+                        </li>
+                        <li>
+                            <a ui-sref="servicetracker/assessments({ providerId: vm.user.UserID, type: 1 })" ui-sref-opts="{ reload: true }" href="https://www.seis.org/servicetracker/assessments?providerId=427104&amp;type=1">Assessments</a>
+                        </li>
+                        <!-- ngIf: vm.userContext.hasPermission(54) -->
+                        <li>
+                            <a ui-sref="servicetracker/rosters({ providerId: vm.user.UserID })" ui-sref-opts="{ reload: true }" href="https://www.seis.org/servicetracker/rosters?providerId=427104">Rosters</a>
+                        </li>
+                        <li>
+                            <a ui-sref="servicetracker/reports({ providerId: vm.user.UserID })" ui-sref-opts="{ reload: true }" href="https://www.seis.org/servicetracker/reports?providerId=427104">Reports</a>
+                        </li>
+                    </ul><!-- end ngIf: vm.user.IsProvidingServices || vm.user.LevelOfUser === 'Teacher' -->
+                </li><!-- end ngIf: vm.userContext.hasPermission(38) -->
+                <li class="dropdown">
+                    <a href="https://www.seis.org/#" class="dropdown-toggle" data-toggle="dropdown">Training Materials
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu">
+                        
+                        <li>
+                            <a ng-click="vm.newWindowFAQ()">FAQs</a>
+                        </li>
+                        <li>
+                            <a ui-sref="helpcenter/manuals" ui-sref-opts="{ reload: true }" href="https://www.seis.org/helpcenter/manuals">Training Materials</a>
+                        </li>
+                        <!-- <li>
+                            <a ui-sref="helpcenter/videos" ui-sref-opts="{ reload: true }">Training Videos</a>
+                        </li> -->
+                        <li>
+                            <a ui-sref="helpcenter/terms" ui-sref-opts="{ reload: true }" href="https://www.seis.org/helpcenter/terms">Terms of Use</a>
+                        </li>
+                    </ul>
+				</li>
+				<!-- ngIf: !vm.isDemo --><li tabindex="0" ng-if="!vm.isDemo" class="ng-scope">
+					<a data-ng-click="vm.openContactModal()" title="Contact SEIS" style="cursor:pointer;">
+						Contact SEIS
+                    </a>
+				</li><!-- end ngIf: !vm.isDemo -->
+            </ul>
+            <ul class="nav navbar-nav navbar-right">
+                <li style="margin-right: 1rem; height: 45px;">
+					<a href="javascript:void(0);" uib-tooltip="Log out" style="height: 100%" tooltip-append-to-body="true" data-ng-click="vm.logout()">
+                        <div style="float: left">
+                            <span style="font-size: 14px;">Logout</span>
+                        </div>
+                        <div style="float: right; padding-left: 10px;">
+                            <i class="fa fa-sign-out" aria-hidden="true" style="font-size: 22px;"></i>
+						    <span class="sr-only">Sign Out</span>
+                        </div>   
+					</a>
+				</li>
+            </ul>
+        </div>
+    </div>
+</div></div>
+		<public-menu ng-hide="vm.isLoggedIn" class="hidden-print ng-isolate-scope ng-hide" style=""><div id="public-menu" class="navbar navbar-default">
+    <div class="container" id="menu-container">
+        <div class="full-nav">
+            <ul class="nav navbar-nav navbar-left" style="width: 100%;">
+                <li><a ui-sref="home" href="https://www.seis.org/">Home</a></li>
+                <!-- <li><a ui-sref="features">Features</a></li> -->
+                <!-- <li><a ui-sref="testimonials">Testimonials</a></li> -->
+                <li><a ui-sref="contact" ui-sref-opts="{reload: true}" href="https://www.seis.org/contact">Contact Us</a></li>
+                <li style="float: right !important"><a ui-sref="login" href="https://www.seis.org/login">Login</a></li>
+            </ul>
+        </div>
+
+        <div class="mobile-nav">
+            <button class="hamburger hamburger--collapse mobile-nav-burger" type="button" aria-label="Toggle navigation">
+                <span class="hamburger-box">
+                    <span class="hamburger-inner"></span>
+                </span>
+            </button>
+            <a class="pull-right" href="https://www.seis.org/">
+                <img alt="Special Education Information System" src="./SEIS - Goal_files/logo.svg" style="height: 44px;">
+            </a>
+        </div>
+    </div>
+</div></public-menu>
+		<!-- <div ng-include="'app/layout/public/menu.html'" ng-hide="vm.isLoggedIn" class="hidden-print"></div> -->
+
+		<section ng-class="{&#39;casemis-season&#39;: vm.isCasemisSeason, &#39;container-fluid&#39;: vm.isLoggedIn, &#39;container&#39;: !vm.isLoggedIn &amp;&amp; !vm.isHomePage}" id="main-body" class="container-fluid casemis-season" style="">
+			<div id="page-title" class="row empty" style="">
+				<div id="main-title" class="col-xs-6 left-col">
+					<h1 id="headerTitle" style="margin-top: 0px;" data-ng-bind="headerTitle" ng-hide="hideTitle" class="ng-binding ng-hide">Goal</h1>
+				</div>
+
+				<div class="col-xs-6 right-col">
+					<div class="pull-right">
+						<!-- ngIf: vm.isHelpdesk -->
+						<!--<button class="btn btn-warning" ng-if="vm.isLoggedIn && !vm.isDemo" ng-click="vm.reportBug()"><i class="fa fa-bug" aria-hidden="true"></i> Report Bug-->
+						<!--</button>-->
+						<!-- ngIf: vm.isHelpdesk -->
+						<!-- ngIf: vm.isLoggedIn && vm.helpGuide -->
+						<button ng-click="vm.showPrintQueue()" ng-show="vm.pendingPrintCount &gt; 0 &amp;&amp; vm.isLoggedIn" class="btn btn-warning ng-hide">
+							<span class="badge ng-binding">0</span> pending
+							<i title="print" class="fa fa-print" aria-hidden="true"></i>
+							<i class="fa fa-circle-o-notch fa-spin" aria-hidden="true"></i>
+							<span class="sr-only">Pending Prints</span>
+						</button>
+					</div>
+				</div>
+			</div>
+			<!-- uiView: --><div ui-view="" id="main-view" class="ng-scope" style=""><div class="row ng-scope">
+	<div class="col-xs-9">
+		<form name="form" class="form-vertical ng-pristine ng-valid-maxlength ng-valid ng-valid-required ng-invalid-add ng-valid-required-remove ng-invalid-required-add ng-valid-remove" form-validation="" ng-submit="vm.saveClick()" novalidate="true">
+			<div class="panel panel-announce">
+				<div class="panel-heading" style="padding-top: 20px; padding-bottom: 20px;">
+					<h1 class="panel-title ng-binding" ng-bind="headerTitle" style="font-size: 30px;">Goal</h1>
+					<!-- ngIf: vm.isFormSaved --><div class="pull-right ng-scope" ng-if="vm.isFormSaved" style="font-size: 13px; color: rgb(102, 102, 102);">
+						<span class="bold">
+							Last Saved:
+						</span>
+						<span ng-bind-html="vm.info.formSaved" class="ng-binding">Ryan Davis on 09/21/2025 09:20 PM</span>
+					</div><!-- end ngIf: vm.isFormSaved -->
+				</div>
+				<!-- uiView: --><div class="panel-body ng-scope" ui-view=""><div class="row ng-scope">
+	<div class="col-xs-6">
+		<label for="goalTitle">Goal Description</label>
+		<input type="text" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-maxlength" maxlength="100" id="goalTitle" ng-model="vm.formData.goalTitle">
+	</div>
+	<div class="col-xs-6">
+		<label for="areaOfNeed">Area of Need</label>
+		<input type="text" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-required ng-valid-maxlength" required="" data-suggestion="true" data-required-message="Compliance Validation: This field is required" id="areaOfNeed" ng-model="vm.formData.areaOfNeed" maxlength="100">
+	</div>
+	<div class="col-xs-6">
+		<label for="goalNum">Measurable Annual Goal #</label>
+		<input type="text" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-maxlength" id="goalNum" ng-model="vm.formData.goalNum" maxlength="100">
+	</div>
+</div>
+
+<hr class="ng-scope">
+
+<div class="form-group ng-scope">
+	<label for="baseline1">Baseline</label>
+	<textarea class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-required ng-valid-maxlength" ng-model="vm.formData.baseline1" data-suggestion="true" data-required-message="Compliance Validation: This field is required" name="baseline1" required="" maxlength="10000" id="baseline1" msd-elastic="" style="overflow: hidden; overflow-wrap: break-word; resize: horizontal; height: 60px;"></textarea>
+</div>
+<div class="form-group ng-scope">
+	<label for="goal">Goal</label>
+	<goal-chooser form="form" save-click="vm.formSettings.saveClick" class="ng-isolate-scope"><button type="button" class="btn btn-primary" ng-click="$ctrl.goToGoalSearch()">Choose Goal</button></goal-chooser>
+	<br>
+	<br>
+	<textarea class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-required ng-valid-maxlength" ng-model="vm.formData.goal" required="" data-suggestion="true" data-required-message="Compliance Validation: This field is required" name="goal" maxlength="10000" id="goal" msd-elastic="" style="overflow: hidden; overflow-wrap: break-word; resize: horizontal; height: 60px;"></textarea>
+</div>
+
+<hr class="ng-scope">
+
+<fieldset class="ng-scope">
+	<legend>Purpose(s) of Goal:</legend>
+
+	<input type="checkbox" id="enablesInvolvement" ng-model="vm.formData.enablesInvolvement" ng-checked="vm.formData.enablesInvolvement" class="ng-pristine ng-untouched ng-valid ng-empty">
+	<label for="enablesInvolvement" class="control-label">Enables student to be involved/progress in general curriculum/state standard</label>
+	<br>
+	
+	<input type="text" class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="vm.formData.standardNum" name="standardNum" id="standardNum" maxlength="500">
+	<br>
+
+	<input type="checkbox" id="addressOtherNeeds" ng-model="vm.formData.addressesOtherNeeds" ng-checked="vm.formData.addressesOtherNeeds" class="ng-pristine ng-untouched ng-valid ng-not-empty">
+	<label class="weightNormal" for="addressesOtherNeeds">Addresses other educational needs resulting from the disability </label>
+	<br>
+
+	<input type="checkbox" id="lingusticallyAppropriate" ng-model="vm.formData.lingusticallyAppropriate" ng-checked="vm.formData.lingusticallyAppropriate" class="ng-pristine ng-untouched ng-valid ng-empty">
+	<label class="weightNormal" for="lingusticallyAppropriate">Linguistically appropriate</label>
+	<br>
+	<br>
+
+	<check-list name="chkGoals" ng-model="vm.formData.chkGoals" list="vm.formLookup.TRANSITION_GOALS" class="ng-pristine ng-untouched ng-valid ng-isolate-scope ng-empty"><!-- ngRepeat: item in list --><div ng-repeat="item in list" class="checkbox ng-scope" style="">
+    <label class="ng-binding">
+        <input type="checkbox" id="goal" ng-disabled="$parent.ngDisabled &amp;&amp; !item.NeverReadOnly" name="chkGoals" value="goal" ng-checked="$parent.ngModel.split($parent.delimiter).indexOf(item.Value) &gt; -1">
+        Transition Goal: <span class="item-details ng-binding"></span>
+    </label>
+</div><!-- end ngRepeat: item in list --><div ng-repeat="item in list" class="checkbox ng-scope" style="">
+    <label class="ng-binding">
+        <input type="checkbox" id="education" ng-disabled="$parent.ngDisabled &amp;&amp; !item.NeverReadOnly" name="chkGoals" value="education" ng-checked="$parent.ngModel.split($parent.delimiter).indexOf(item.Value) &gt; -1">
+        Education/Training <span class="item-details ng-binding"></span>
+    </label>
+</div><!-- end ngRepeat: item in list --><div ng-repeat="item in list" class="checkbox ng-scope" style="">
+    <label class="ng-binding">
+        <input type="checkbox" id="employment" ng-disabled="$parent.ngDisabled &amp;&amp; !item.NeverReadOnly" name="chkGoals" value="employment" ng-checked="$parent.ngModel.split($parent.delimiter).indexOf(item.Value) &gt; -1">
+        Employment <span class="item-details ng-binding"></span>
+    </label>
+</div><!-- end ngRepeat: item in list --><div ng-repeat="item in list" class="checkbox ng-scope" style="">
+    <label class="ng-binding">
+        <input type="checkbox" id="living" ng-disabled="$parent.ngDisabled &amp;&amp; !item.NeverReadOnly" name="chkGoals" value="living" ng-checked="$parent.ngModel.split($parent.delimiter).indexOf(item.Value) &gt; -1">
+        Independent Living <span class="item-details ng-binding"></span>
+    </label>
+</div><!-- end ngRepeat: item in list --></check-list>
+</fieldset>
+
+<div class="form-group top-buffer ng-scope">
+	<label for="personsResponsible">Person(s) Responsible</label>
+	<input type="text" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-maxlength" id="personsResponsible" ng-model="vm.formData.personsResponsible" maxlength="150">
+</div>
+
+<div class="row ng-scope">
+	<div class="col-xs-12">
+		<button class="btn btn-primary ng-binding" type="button" ng-click="vm.toggleObjectives()">
+			Show Objectives
+		</button>
+	</div>
+</div>
+<div ng-hide="vm.formData.showObjective" class="ng-scope ng-hide">
+	<div class="row">
+		<div class="col-xs-12">
+			<label for="objective1">Short-Term Objective</label>
+			<textarea class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="vm.formData.objective1" name="objective1" maxlength="10000" id="objective1" msd-elastic="" style="overflow: hidden; overflow-wrap: break-word; resize: horizontal; height: 60px;"></textarea>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-xs-12">
+			<label for="objective2">Short-Term Objective</label>
+			<textarea class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="vm.formData.objective2" name="objective2" maxlength="10000" id="objective2" msd-elastic="" style="overflow: hidden; overflow-wrap: break-word; resize: horizontal; height: 60px;"></textarea>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-xs-12">
+			<label for="objective3">Short-Term Objective</label>
+			<textarea class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="vm.formData.objective3" name="objective3" maxlength="10000" id="objective3" msd-elastic="" style="overflow: hidden; overflow-wrap: break-word; resize: horizontal; height: 60px;"></textarea>
+		</div>
+	</div>
+</div>
+
+<hr class="ng-scope">
+
+<div class="row ng-scope">
+	<div class="col-xs-12">
+		<a href="javascript:void(0)" title="Clear Progress" alt="Clear Progress" class="btn btn-default ng-isolate-scope" style="color:#000;text-decoration:none;" confirm-dialog="" data-confirm-message="Are you sure you want to clear the progress information?" data-ok-text="Yes" data-cancel-text="Cancel" data-ok-function="vm.clearProgress">Clear Progress</a>
+	</div>
+</div>
+
+<!-- Progress Reports -->
+<div class="row ng-scope">
+	<div class="col-xs-12">
+		<!-- ngRepeat: report in vm.progressReports --><!-- ngIf: report.goalID == vm.formData.goalID --><div class="row ng-scope" ng-repeat="report in vm.progressReports" ng-if="report.goalID == vm.formData.goalID" style="">
+			<hr>
+			<div class="col-xs-6">
+				<b class="ng-binding">Progress Report 1</b>
+				<br>
+				<br>
+				<label for="progressDate">Date</label>
+				<date-picker id="progressDate" ng-model="report.progressDate" class="ng-pristine ng-untouched ng-valid ng-isolate-scope ng-not-empty"><div class="input-group">
+	<div class="input-group-addon calIcon" ng-click="$ctrl.toggleDatepicker()">
+		<i class="fa fa-calendar" aria-hidden="true"></i>
+	</div>
+	<input class="form-control ng-pristine ng-untouched ng-isolate-scope ng-empty ng-valid ng-valid-required" datechooser="" ng-click="$ctrl.hasFocus = true" ng-keyup="$ctrl.keyup($event)" id="progressDate" type="text" ng-model="$ctrl.dateText" data-on-change="$ctrl.onChange" ng-attr-value="$ctrl.ngModel" ng-required="$ctrl.required || $ctrl.ngRequired" ng-disabled="$ctrl.disabled || $ctrl.ngDisabled" ng-readonly="$ctrl.readonly || $ctrl.ngReadonly" aria-label="" value="01/08/2025">
+</div></date-picker>
+			</div>
+			<div class="col-xs-12">
+				<div class="row">
+					<div class="col-xs-6">
+						<label for="summary">Summary</label>
+						<textarea rows="5" spellcheck="true" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-maxlength" ng-model="report.summary" id="summary" maxlength="5000"></textarea>
+					</div>
+					<div class="col-xs-6">
+						<label for="comment">Comment</label>
+						<textarea rows="5" spellcheck="true" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-maxlength" ng-model="report.comment" id="comment" maxlength="5000"></textarea>
+					</div>
+				</div>
+			</div>
+			<div class="col-xs-6">
+				<!-- ngIf: $index>2 -->
+			</div>
+		</div><!-- end ngIf: report.goalID == vm.formData.goalID --><!-- end ngRepeat: report in vm.progressReports --><!-- ngIf: report.goalID == vm.formData.goalID --><div class="row ng-scope" ng-repeat="report in vm.progressReports" ng-if="report.goalID == vm.formData.goalID">
+			<hr>
+			<div class="col-xs-6">
+				<b class="ng-binding">Progress Report 2</b>
+				<br>
+				<br>
+				<label for="progressDate">Date</label>
+				<date-picker id="progressDate" ng-model="report.progressDate" class="ng-pristine ng-untouched ng-valid ng-isolate-scope ng-not-empty"><div class="input-group">
+	<div class="input-group-addon calIcon" ng-click="$ctrl.toggleDatepicker()">
+		<i class="fa fa-calendar" aria-hidden="true"></i>
+	</div>
+	<input class="form-control ng-pristine ng-untouched ng-isolate-scope ng-empty ng-valid ng-valid-required" datechooser="" ng-click="$ctrl.hasFocus = true" ng-keyup="$ctrl.keyup($event)" id="progressDate" type="text" ng-model="$ctrl.dateText" data-on-change="$ctrl.onChange" ng-attr-value="$ctrl.ngModel" ng-required="$ctrl.required || $ctrl.ngRequired" ng-disabled="$ctrl.disabled || $ctrl.ngDisabled" ng-readonly="$ctrl.readonly || $ctrl.ngReadonly" aria-label="" value="06/05/2025">
+</div></date-picker>
+			</div>
+			<div class="col-xs-12">
+				<div class="row">
+					<div class="col-xs-6">
+						<label for="summary">Summary</label>
+						<textarea rows="5" spellcheck="true" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-maxlength" ng-model="report.summary" id="summary" maxlength="5000"></textarea>
+					</div>
+					<div class="col-xs-6">
+						<label for="comment">Comment</label>
+						<textarea rows="5" spellcheck="true" class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="report.comment" id="comment" maxlength="5000"></textarea>
+					</div>
+				</div>
+			</div>
+			<div class="col-xs-6">
+				<!-- ngIf: $index>2 -->
+			</div>
+		</div><!-- end ngIf: report.goalID == vm.formData.goalID --><!-- end ngRepeat: report in vm.progressReports --><!-- ngIf: report.goalID == vm.formData.goalID --><div class="row ng-scope" ng-repeat="report in vm.progressReports" ng-if="report.goalID == vm.formData.goalID">
+			<hr>
+			<div class="col-xs-6">
+				<b class="ng-binding">Progress Report 3</b>
+				<br>
+				<br>
+				<label for="progressDate">Date</label>
+				<date-picker id="progressDate" ng-model="report.progressDate" class="ng-pristine ng-untouched ng-valid ng-isolate-scope ng-empty"><div class="input-group">
+	<div class="input-group-addon calIcon" ng-click="$ctrl.toggleDatepicker()">
+		<i class="fa fa-calendar" aria-hidden="true"></i>
+	</div>
+	<input class="form-control ng-pristine ng-untouched ng-isolate-scope ng-empty ng-valid ng-valid-required" datechooser="" ng-click="$ctrl.hasFocus = true" ng-keyup="$ctrl.keyup($event)" id="progressDate" type="text" ng-model="$ctrl.dateText" data-on-change="$ctrl.onChange" ng-attr-value="$ctrl.ngModel" ng-required="$ctrl.required || $ctrl.ngRequired" ng-disabled="$ctrl.disabled || $ctrl.ngDisabled" ng-readonly="$ctrl.readonly || $ctrl.ngReadonly" aria-label="" value="">
+</div></date-picker>
+			</div>
+			<div class="col-xs-12">
+				<div class="row">
+					<div class="col-xs-6">
+						<label for="summary">Summary</label>
+						<textarea rows="5" spellcheck="true" class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="report.summary" id="summary" maxlength="5000"></textarea>
+					</div>
+					<div class="col-xs-6">
+						<label for="comment">Comment</label>
+						<textarea rows="5" spellcheck="true" class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" ng-model="report.comment" id="comment" maxlength="5000"></textarea>
+					</div>
+				</div>
+			</div>
+			<div class="col-xs-6">
+				<!-- ngIf: $index>2 -->
+			</div>
+		</div><!-- end ngIf: report.goalID == vm.formData.goalID --><!-- end ngRepeat: report in vm.progressReports -->
+	</div>
+	<div class="col-xs-12">
+		<button id="btnAddProgressReport" type="button" class="btn btn-primary" ng-click="vm.addProgressReport(vm.formData.goalID)">Add Progress Report</button>
+	</div>
+</div>
+
+<div class="form-group top-buffer ng-scope">
+	<label for="reviewDate">Annual Review</label>
+	<date-picker ng-model="vm.formData.reviewDate" class="ng-pristine ng-untouched ng-valid ng-isolate-scope ng-not-empty"><div class="input-group">
+	<div class="input-group-addon calIcon" ng-click="$ctrl.toggleDatepicker()">
+		<i class="fa fa-calendar" aria-hidden="true"></i>
+	</div>
+	<input class="form-control ng-pristine ng-untouched ng-isolate-scope ng-empty ng-valid ng-valid-required" datechooser="" ng-click="$ctrl.hasFocus = true" ng-keyup="$ctrl.keyup($event)" id="reviewDate" type="text" ng-model="$ctrl.dateText" data-on-change="$ctrl.onChange" ng-attr-value="$ctrl.ngModel" ng-required="$ctrl.required || $ctrl.ngRequired" ng-disabled="$ctrl.disabled || $ctrl.ngDisabled" ng-readonly="$ctrl.readonly || $ctrl.ngReadonly" aria-label="" value="09/19/2025">
+</div></date-picker>
+	<br>
+	<label for="goalMet">Goal Met</label>
+	<radio-list data-ng-attr-list="vm.formLookup.YES_NO" ng-model="vm.formData.goalMet" id="goalMet" name="goalMet" data-inline="true" class="ng-pristine ng-untouched ng-valid ng-isolate-scope ng-not-empty" list="vm.formLookup.YES_NO"><!-- ngRepeat: item in list --><label ng-repeat="item in list" class="radio-inline ng-binding ng-scope" style="">
+	<input type="radio" id="goalMet4310" ng-click="toggle(item.Value)" ng-disabled="$parent.disabled" ng-checked="$parent.checked == item.Value" ng-required="$parent.required" ng-readonly="$parent.readonly" name="goalMet">
+	Yes <span class="item-details italicize ng-binding" style="color:blue;"></span>
+	<!-- ngIf: hasOr && list.length !== $index + 1 -->
+</label><!-- end ngRepeat: item in list --><label ng-repeat="item in list" class="radio-inline ng-binding ng-scope" style="">
+	<input type="radio" id="goalMet4311" ng-click="toggle(item.Value)" ng-disabled="$parent.disabled" ng-checked="$parent.checked == item.Value" ng-required="$parent.required" ng-readonly="$parent.readonly" name="goalMet" checked="checked">
+	No <span class="item-details italicize ng-binding" style="color:blue;"></span>
+	<!-- ngIf: hasOr && list.length !== $index + 1 -->
+</label><!-- end ngRepeat: item in list --></radio-list>
+</div>
+
+<div class="row ng-scope">
+	<div class="col-xs-12">
+		<label for="comment4">Comments</label>
+		<textarea class="form-control ng-pristine ng-untouched ng-valid ng-not-empty ng-valid-maxlength" ng-model="vm.formData.comment4" name="comment4" maxlength="5000" id="comment4" msd-elastic="" style="overflow: hidden; overflow-wrap: break-word; resize: horizontal; height: 60px;"></textarea>
+	</div>
+</div></div>
+			</div>
+		</form>
+	</div>
+	<div id="sideBarCont" class="col-xs-3" sticky-bar="" style="padding-left: 0px;"><div class="sticky-init" id="sticky-bar" style="right: 1em; min-width: 289px;">
+		<!-- ngIf: !vm.formSettings.isAmendment && !vm.formSettings.isLock --><student-profile-search ng-if="!vm.formSettings.isAmendment &amp;&amp; !vm.formSettings.isLock" class="ng-scope ng-isolate-scope"><div class="panel panel-default sideSearch typeahead-demo">
+    <div class="panel-heading">
+        <div class="row">
+            <div class="col-xs-2">
+                <h3 class="panelHeader">Search</h3>
+            </div>
+            <div class="col-xs-10 formNavIcon">
+                <div class="pull-right">
+                    <!-- ngIf: $ctrl.previous --><span data-toggle="tooltip" data-placement="bottom" title="Previous Student" ng-if="$ctrl.previous" class="ng-scope">
+                        <a href="https://www.seis.org/#" class="pad10left" ng-click="$ctrl.goToStudent($ctrl.previous)">
+							<i class="fa fa-arrow-left" aria-hidden="true"></i>
+						</a>
+                    </span><!-- end ngIf: $ctrl.previous -->
+                    <!-- ngIf: $ctrl.next --><span ng-if="$ctrl.next" title="Next Student" class="ng-scope">
+                        <a href="https://www.seis.org/#" class="pad10left" ng-click="$ctrl.goToStudent($ctrl.next)" data-original-title="Next Student">
+							<i class="fa fa-arrow-right" aria-hidden="true"></i>
+						</a>
+                    </span><!-- end ngIf: $ctrl.next -->
+                </div>
+            </div>
+        </div>
+        <!-- end row -->
+    </div>
+    <div class="panel-body">
+        <div>
+            <input type="text" ng-model="$ctrl.student" ng-model-options="$ctrl.modelOptions" placeholder="Search by Name, DOB, SEIS ID or SSID" typeahead-on-select="$ctrl.selectedStudent()" typeahead-min-length="3" typeahead-no-results="noResults" no-dirty="" typeahead-loading="loadingLocations" uib-typeahead="student as student.Text for student in $ctrl.searchForStudent($viewValue) | limitTo : 8" maxlength="50" class="form-control ng-pristine ng-untouched ng-valid ng-empty ng-valid-maxlength" style="margin-bottom: 0px !important" aria-autocomplete="list" aria-expanded="false" aria-owns="typeahead-4314-3569"><ul class="dropdown-menu ng-isolate-scope ng-hide" ng-show="isOpen() &amp;&amp; !moveInProgress" ng-style="{top: position().top+&#39;px&#39;, left: position().left+&#39;px&#39;}" style="display: block;" role="listbox" aria-hidden="true" uib-typeahead-popup="" id="typeahead-4314-3569" matches="matches" active="activeIdx" select="select(activeIdx)" move-in-progress="moveInProgress" query="query" position="position">
+    <!-- ngRepeat: match in matches track by $index -->
+</ul>
+
+        </div>
+        <i ng-show="loadingLocations" class="fa fa-refresh fa-spin fa-fw ng-hide"></i>
+        <div ng-show="noResults" style="margin-top: 10px;" class="ng-hide">
+            <i class="glyphicon glyphicon-remove"></i> No Results Found
+        </div>
+
+    </div>
+</div></student-profile-search><!-- end ngIf: !vm.formSettings.isAmendment && !vm.formSettings.isLock -->
+		<!-- ngIf: vm.info && vm.student --><student-profile ng-if="vm.info &amp;&amp; vm.student" student="vm.student" info="vm.info" class="ng-scope ng-isolate-scope"><div class="panel panel-default" data-site-wide="true" data-remember="true">
+	<div class="panel-heading">
+		<div class="row">
+			<div class="col-xs-6">
+				<h3 class="panelHeader">Student</h3>
+			</div>
+			<!-- ngIf: $ctrl.hasVisibleQuickLinks && !$ctrl.isCalpadsTransactions --><div class="col-xs-6 pull-right studentMenu ng-scope" id="studentQuickLinks" ng-if="$ctrl.hasVisibleQuickLinks &amp;&amp; !$ctrl.isCalpadsTransactions">
+				<button class="pull-right dropdown-toggle quick-links-button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-hidden="true" type="button">
+					<span style="font-size:0.9em;color:#1C809B;padding-right:3px;">Quick Links</span>
+					<i class="fa fa-th-large"></i>
+				</button>
+				<ul class="dropdown-menu">
+					<li>
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;profile&#39;)" title="Edit Student Record" alt="Edit Student Record">Edit Student Record</a>
+					</li>
+					<!-- ngIf: !$ctrl.isCalpadsTransactions --><li ng-if="!$ctrl.isCalpadsTransactions" class="ng-scope">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;futureIEP&#39;)" title="Future IEP" alt="Future IEP">Future IEP</a>
+					</li><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+					<!-- ngIf: $ctrl.showCurrentIEP && !$ctrl.isCalpadsTransactions --><li ng-if="$ctrl.showCurrentIEP &amp;&amp; !$ctrl.isCalpadsTransactions" class="ng-scope" style="">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;currentIEP&#39;)" title="Current IEP" alt="Current IEP">Current IEP</a>
+					</li><!-- end ngIf: $ctrl.showCurrentIEP && !$ctrl.isCalpadsTransactions -->
+					<!-- ngIf: $ctrl.showHistoricalIep --><li ng-if="$ctrl.showHistoricalIep" class="ng-scope" style="">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;historicalIep&#39;)" title="Historical IEPs" alt="Historical IEPs">Historical IEPs</a>
+					</li><!-- end ngIf: $ctrl.showHistoricalIep -->
+					<!-- ngIf: $ctrl.showProgressReport && !$ctrl.isCalpadsTransactions --><li ng-if="$ctrl.showProgressReport &amp;&amp; !$ctrl.isCalpadsTransactions" class="ng-scope">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;progressReport&#39;)" title="Progress Reports" alt="Progress Reports">Progress Reports</a>
+					</li><!-- end ngIf: $ctrl.showProgressReport && !$ctrl.isCalpadsTransactions -->
+					<!-- ngIf: $ctrl.isTeacher --><li ng-if="$ctrl.isTeacher" class="ng-scope">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;serviceTracker&#39;)" title="Service Tracker" alt="Service Tracker">Service Tracker</a>
+					</li><!-- end ngIf: $ctrl.isTeacher -->
+					<!-- ngIf: $ctrl.showDrdp -->
+					<li>
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;ieps&#39;)" title="Student IEPs" alt="Student IEPs">Student IEPs</a>
+					</li>
+					<!-- ngIf: !$ctrl.isCalpadsTransactions --><li ng-if="!$ctrl.isCalpadsTransactions" class="ng-scope">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;message&#39;)" title="Email Team" alt="Email Team">Email Team</a>
+					</li><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+					<!-- ngIf: !$ctrl.isCalpadsTransactions --><li ng-if="!$ctrl.isCalpadsTransactions" class="ng-scope">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;library&#39;)" title="Doc Library" alt="Doc Library">Doc Library</a>
+					</li><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+					<!-- ngIf: !$ctrl.isCalpadsTransactions --><li ng-if="!$ctrl.isCalpadsTransactions" class="ng-scope">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;attachments&#39;)" title="Attachments" alt="Attachments">Attachments</a>
+					</li><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+					<!-- ngIf: $ctrl.isTeacher --><li ng-if="$ctrl.isTeacher" class="ng-scope">
+						<a href="javascript:void(0)" ng-click="$ctrl.takeAction(&#39;change&#39;)" title="Student Change Form" alt="Student Change Form">Student Change Form</a>
+					</li><!-- end ngIf: $ctrl.isTeacher -->
+					<!-- ngIf: $ctrl.hasCalpadsReportablePermission -->
+				</ul>
+			</div><!-- end ngIf: $ctrl.hasVisibleQuickLinks && !$ctrl.isCalpadsTransactions -->
+		</div>
+	</div>
+	<loading-data data-loading="$ctrl.isLoading" class="ng-isolate-scope"><div ng-show="loading" style="margin-top: 5px; display: inline-block;" class="ng-hide">
+    <span><i class="fa fa-refresh fa-spin fa-2x fa-fw"></i></span>
+
+    <h5 style="display: inline-block; padding: 0; margin-bottom: 0">Loading...</h5>
+</div></loading-data>
+	<div class="panel-body studentInfo">
+		<div class="spaced" ng-show="!$ctrl.isLoading">
+			<div class="ng-binding">
+				<strong>Name:</strong>
+				Victor Renteria Cabrera
+			</div>
+			<div class="ng-binding">
+				<strong>DOB:</strong>
+				08/20/2013
+			</div>
+			<div class="ng-binding">
+				<strong>Age:</strong>
+				12 year(s) 1 months
+			</div>
+			<!-- ngIf: !$ctrl.isCalpadsTransactions --><div ng-if="!$ctrl.isCalpadsTransactions" class="ng-binding ng-scope">
+				<strong>Grade:</strong>
+				Seventh grade
+			</div><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+			<div class="ng-binding">
+				<strong>SEIS ID:</strong>
+				1421198
+			</div>
+			<div class="ng-binding">
+				<strong>SSID:</strong>
+				8640754097
+			</div>
+			<!-- ngIf: $ctrl.student.AdditionalStudentID && !$ctrl.isCalpadsTransactions --><div ng-if="$ctrl.student.AdditionalStudentID &amp;&amp; !$ctrl.isCalpadsTransactions" class="ng-binding ng-scope">
+				<strong>District ID:</strong>
+				723722866
+			</div><!-- end ngIf: $ctrl.student.AdditionalStudentID && !$ctrl.isCalpadsTransactions -->
+			<div class="ng-binding">
+				<strong>Reporting LEA:</strong>
+				Vacaville Unified
+			</div>
+			<div class="ng-binding">
+				<strong>DSEA:</strong>
+				Vacaville Unified
+			</div>
+			<!-- ngIf: !$ctrl.isCalpadsTransactions --><div ng-if="!$ctrl.isCalpadsTransactions" class="ng-binding ng-scope">
+				<strong>School:</strong>
+				Willis Jepson Middle
+			</div><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+			<!-- ngIf: $ctrl.isCaseManagerVisible && $ctrl.hasVisibleQuickLinks && !$ctrl.isCalpadsTransactions --><div ng-if="$ctrl.isCaseManagerVisible &amp;&amp; $ctrl.hasVisibleQuickLinks &amp;&amp; !$ctrl.isCalpadsTransactions" class="ng-binding ng-scope" style="">
+				<strong>Case Manager:</strong>
+				Ryan Davis
+			</div><!-- end ngIf: $ctrl.isCaseManagerVisible && $ctrl.hasVisibleQuickLinks && !$ctrl.isCalpadsTransactions -->
+			<!-- ngIf: !$ctrl.isCalpadsTransactions --><div ng-if="!$ctrl.isCalpadsTransactions" class="ng-binding ng-scope">
+				<strong>Future IEP Date:</strong>
+				09/22/2025
+			</div><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+			<!-- ngIf: !$ctrl.isCalpadsTransactions --><div ng-if="!$ctrl.isCalpadsTransactions" class="ng-binding ng-scope">
+				<strong>Current IEP Date:</strong>
+				09/24/2024
+			</div><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+			<!-- ngIf: !$ctrl.isCalpadsTransactions --><div ng-if="!$ctrl.isCalpadsTransactions" class="ng-binding ng-scope">
+				<strong>Affirmed On:</strong>
+				10/25/2024
+			</div><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+			<div class="ng-binding">
+				<strong>Unaffirmed IEP:</strong>
+				Yes
+			</div>
+			<div class="ng-binding">
+				<strong>Unaffirmed Amendment:</strong>
+				No
+			</div>
+			<!-- ngIf: !$ctrl.isCalpadsTransactions --><div ng-if="!$ctrl.isCalpadsTransactions" class="ng-scope">
+				<!-- ngIf: $ctrl.student.DoNotReport -->
+				<!-- ngIf: $ctrl.student.IsDuplicate -->
+			</div><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+		</div>
+
+		<!-- ngIf: !$ctrl.isCalpadsTransactions --><div id="profile-alerts" ng-if="!$ctrl.isCalpadsTransactions" class="ng-scope">
+			<!-- ngIf: $ctrl.student.pending -->
+			<!-- ngIf: $ctrl.student.eligible --><i ng-if="$ctrl.student.eligible" class="status Eligible ng-scope" title="Status: Eligible" style=""></i><!-- end ngIf: $ctrl.student.eligible -->
+			<!-- ngIf: !$ctrl.student.dosMatchDor -->
+			<!-- ngIf: $ctrl.student.ShowAlertEdRights -->
+			<!-- ngIf: $ctrl.student.ShowAlertHealth --> 
+			<!-- ngIf: $ctrl.student.ShowSocialWorker -->
+			<!-- ngIf: $ctrl.showESignatureLock -->
+			<!-- ngIf: $ctrl.student.ShowAlertParentRestrict -->
+			<!-- ngIf: $ctrl.student.DoNotReport -->
+			<span id="transportation-alert">
+				<!-- ngIf: $ctrl.student.ShowAlertTransportation -->
+			</span>
+		</div><!-- end ngIf: !$ctrl.isCalpadsTransactions -->
+	</div>
+</div>
+<style>
+	#studentQuickLinks .dropdown-menu>li>a {
+		font-size: 12px !important;
+		padding: 8px 15px !important;
+		line-height: 1.4 !important;
+	}
+
+	#studentQuickLinks .quick-links-button {
+		background: transparent;
+		border: 0;
+	}
+	#profile-alerts {
+		display: flex;
+		vertical-align: middle;
+		margin-bottom: 5px;
+	}
+	#profile-alerts i {
+		margin-right: 4px;
+	}
+
+	#profile-alerts .status {
+		border-radius: 50%;
+		display: inline-block;
+	}
+
+	#profile-alerts .status.Eligible {
+		background: #418BCA;
+	}
+
+	#profile-alerts .status.Pending {
+		background: #5CB85C;
+	}
+
+	#profile-alerts .status.dos-dor {
+		background: #FF99CC;
+	}
+	#transportation-alert {
+		margin-top: .4px;
+		font-size: 1.23rem;
+	}
+</style></student-profile><!-- end ngIf: vm.info && vm.student -->
+		<!-- ngIf: vm.formSettings.isLock -->
+		<!-- ngIf: !vm.formSettings.isLock --><div ng-if="!vm.formSettings.isLock" class="ng-scope">
+			<!-- ngIf: vm.formSettings.showFormButtons --><forms-buttons form="form" loading="vm.loading" save-click="vm.saveClick" ng-if="vm.formSettings.showFormButtons" student="vm.student" is-amendment="vm.formSettings.isAmendment" class="ng-scope ng-isolate-scope"><div class="row">
+    <div class="col-xs-12" style="margin-bottom:15px">
+        <!-- ngIf: !$ctrl.isSummary() --><div class="col-xs-4 saveBtns ng-scope" ng-if="!$ctrl.isSummary()">
+            <button type="button" id="btnSave" class="btn btn-primary btn100" ng-click="$ctrl.saveForm(false, false)">
+                Save
+        		<i class="fa fa-circle-o-notch fa-spin ng-hide" ng-show="$ctrl.loading"></i>
+            </button>
+        </div><!-- end ngIf: !$ctrl.isSummary() -->
+        <!-- ngIf: !$ctrl.isSummary() --><div class="col-xs-4 saveBtns ng-scope" ng-if="!$ctrl.isSummary()">
+            <!-- ngIf: !$ctrl.doUseQuickPrint -->
+            <!-- ngIf: $ctrl.doUseQuickPrint && !$ctrl.formInfo.HasSpanish -->
+
+			  <!-- ngIf: $ctrl.doUseQuickPrint && $ctrl.formInfo.HasSpanish --><div class="dropdown btn btn-primary btn100 ng-scope" data-ng-if="$ctrl.doUseQuickPrint &amp;&amp; $ctrl.formInfo.HasSpanish" style="">
+			  	<div class="dropdown-toggle" data-toggle="dropdown">Print 
+					  <b class="caret"></b> 
+					  <i ng-show="$ctrl.isPrinting" class="fa fa-circle-o-notch fa-spin fa-fw ng-hide" aria-hidden="true"></i>
+			  	</div>
+			  	<div class="dropdown-menu">
+			  		<div ng-click="$ctrl.saveForm(true, false)">
+						English
+			  		</div>
+			  		<div ng-click="$ctrl.saveForm(true, true)">
+						Spanish
+			  		</div>
+			  	</div>
+			  </div><!-- end ngIf: $ctrl.doUseQuickPrint && $ctrl.formInfo.HasSpanish -->
+        </div><!-- end ngIf: !$ctrl.isSummary() -->
+        <!-- ngIf: $ctrl.hasAffirm --><div class="col-xs-4 saveBtns ng-scope" ng-if="$ctrl.hasAffirm">
+            <button type="button" id="btnAffirm" class="btn btn-primary btn100" ng-click="$ctrl.takeAction(&#39;affirm&#39;)">
+				Affirm
+            </button>
+        </div><!-- end ngIf: $ctrl.hasAffirm -->
+    </div>
+    <!-- ngIf: $ctrl.isForm() --><div class="col-xs-12 ng-scope" ng-if="$ctrl.isForm()" style="margin-bottom:0;">
+        <div class="col-xs-6 saveBtns" ng-click="$ctrl.saveAndReturn()">
+            <button id="btnSaveAndReturn" class="btn btn-primary btn100">Save and Return</button>
+        </div>
+        <div class="col-xs-6 saveBtns" ng-click="$ctrl.cancelAndReturn()">
+            <button id="btnCancelAndReturn" type="button" class="btn btn-primary btn100">Cancel and Return</button>
+        </div>
+    </div><!-- end ngIf: $ctrl.isForm() -->
+    <!-- ngIf: $ctrl.isAmendment -->
+</div>
+
+<style type="text/css">
+
+	.dropdown-menu > div {
+		color: black;
+		text-align: center;
+		vertical-align: middle;
+		padding: 8px 12px;
+		font-size: 15px;
+		line-height: 1.4;
+		width: 100%;
+	}
+
+	.dropdown-menu > div:hover {
+		background-color:whitesmoke;
+	}
+
+</style></forms-buttons><!-- end ngIf: vm.formSettings.showFormButtons -->
+			<form-navigation forms="vm.navForms" class="ng-isolate-scope"><!-- ngIf: $ctrl.stateInList() -->
+<style>
+    .formNavIcon a:hover {
+        text-decoration: none;
+    }
+</style></form-navigation>
+		</div><!-- end ngIf: !vm.formSettings.isLock -->
+	</div></div>
+</div></div>
+			<div class="scroll-top">
+				<button class="btn btn-primary" title="Scroll to Top" ng-click="vm.scrollTop()">
+					<i class="fa fa-arrow-up" aria-hidden="true"></i>
+					<span class="sr-only">Scroll to top</span>
+				</button>
+			</div>
+		</section>
+
+	</div>
+	<footer id="footer" class="hidden-print">
+		<div id="footerCont" class="container">
+			<div class="row">
+				<div class="col-xs-12 col-md-5 no-mrg-btm">
+					<div class="pull-right ng-binding">Version: release-176.0</div>
+					<h2 class="about">About SEIS</h2>
+					<p>SEIS is managed and maintained by CodeStack, a department of the San Joaquin County Office of Education.
+						Copyright © 2015
+						SEIS. All rights reserved. <a href="https://www.seis.org/requirements" ui-sref="requirements">System Requirements</a></p>
+
+					<div class="logo-control">
+						<a href="http://www.sjcoe.org/" target="_blank">
+							<img class="footer-logo sjc" src="./SEIS - Goal_files/sjcoe.png" alt="SJCOE logo">
+						</a>
+
+						<a href="http://www.codestack.org/" target="_blank">
+							<img class="footer-logo codestack" src="./SEIS - Goal_files/CodeStack.png" alt="CodeStack logo">
+						</a>
+					</div>
+				</div>
+
+				<div class="col-xs-12 col-md-3 no-mrg-btm">
+					<h2>Follow Us On</h2>
+					<a href="http://www.twitter.com/CodeStackSJ" target="_blank" class="social-icon">
+						<img src="./SEIS - Goal_files/twitter.jpg" alt="CodeStack Twitter" title="Twitter">
+					</a>
+
+					<a href="http://www.instagram.com/CodeStackSJ" target="_blank" class="social-icon">
+						<img src="./SEIS - Goal_files/instagram.jpg" alt="CodeStack Instagram" title="CodeStack Instagram">
+					</a>
+
+					<a href="http://www.youtube.com/CodeStackSJ" target="_blank" class="social-icon">
+						<img src="./SEIS - Goal_files/youtube.jpg" alt="CodeStack YouTube" title="CodeStack YouTube">
+					</a>
+
+					<a href="https://www.facebook.com/SEIS.org" target="_blank" class="social-icon">
+						<img src="./SEIS - Goal_files/facebook.jpg" alt="SEIS Facebook" title="SEIS Facebook">
+					</a>
+
+					<h2 class="join">Join Our Team</h2>
+					<p>Visit
+						<a href="https://www.edjoin.org/sjcoe" target="_blank">EDJOIN.org</a> to view our open positions.</p>
+				</div>
+
+				<div class="col-xs-12 col-md-4 no-mrg-btm">
+					<h2>CodeStack Sites</h2>
+					<ul class="cedr-sites">
+						<li>
+							<a href="http://www.codestack.org/" target="_blank">
+								<img src="./SEIS - Goal_files/icon_codestack.png" alt="CodeStack" title="CodeStack">CodeStack
+							</a>
+						</li>
+
+						<li>
+							<a href="https://seis.org/" target="_blank">
+								<img src="./SEIS - Goal_files/icon_seis.png" alt="SEIS" title="SEIS">SEIS
+							</a>
+						</li>
+
+						<li>
+							<a href="http://www.edjoin.org/" target="_blank">
+								<img src="./SEIS - Goal_files/icon_edjoin.png" alt="EDJOIN" title="EDJOIN">EDJOIN
+							</a>
+						</li>
+
+						<li>
+							<a href="http://www.beyondsst.org/" target="_blank">
+								<img src="./SEIS - Goal_files/icon_sst.png" alt="Beyond SST" title="Beyond SST">Beyond SST
+							</a>
+						</li>
+
+						<li>
+							<a href="http://www.csconf.org/" target="_blank">
+								<img src="./SEIS - Goal_files/csconf_2022.png" alt="CodeStack Conference" title="CodeStack Conference">CodeStack Conference
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</footer>
+</div></div>
+    <script src="./SEIS - Goal_files/lib-27043cf58a.js"></script>
+
+    <script>
+        var $zoho=$zoho || {};
+        $zoho.salesiq = $zoho.salesiq || {
+            values:{},
+            ready:function(){ }};
+        <!-- build:zohowidgetcode -->
+        $zoho.salesiq.widgetcode='98d8997d9f89644ed3c1d2ab3b75a9775ea542aecee69b878ded9b670d76ad711a2010ab7b6727677d37b27582c0e9c4';
+        <!-- endbuild -->
+
+
+
+
+
+
+
+
+
+    </script>
+
+    <!-- Bootstrapping -->
+    <!-- Additional scripts -->
+
+    <script src="./SEIS - Goal_files/vendor-6b3e1f4164.js"></script>
+
+    <script src="./SEIS - Goal_files/app-68304b2f04.js"></script>
+
+    <!-- inject:templates:js -->
+    <!-- endinject -->
+
+
+
+<iframe id="nr-ext-rsicon" style="position: absolute; display: none; width: 50px; height: 50px; z-index: 2147483647; border-style: none; background: transparent; top: 5806px; left: 692px;" src="./SEIS - Goal_files/saved_resource.html"></iframe><div class="select2-drop select2-display-none select2-with-searchbox select2-drop-active" style="display: none; left: 30px; width: 522px; top: 1306px; bottom: auto;">   <div class="select2-search">       <label for="s2id_autogen42_search" class="select2-offscreen">Science (Grades 5, 8 &amp; High School)</label>       <input type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" class="select2-input" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-owns="select2-results-42" id="s2id_autogen42_search" placeholder="">   </div>   <ul class="select2-results" role="listbox" id="select2-results-42"></ul></div><div class="select2-drop select2-display-none select2-with-searchbox select2-drop-active" style="display: none; left: 30px; width: 522px; top: 339px; bottom: auto;">   <div class="select2-search">       <label for="s2id_autogen64_search" class="select2-offscreen">
+						Service
+						*
+					</label>       <input type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" class="select2-input" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-owns="select2-results-64" id="s2id_autogen64_search" placeholder="">   </div>   <ul class="select2-results" role="listbox" id="select2-results-64"></ul></div><div class="select2-drop select2-display-none select2-with-searchbox select2-drop-active" style="display: none; left: 30px; width: 522px; top: 251px; bottom: auto;">   <div class="select2-search">       <label for="s2id_autogen62_search" class="select2-offscreen">Provider Agency
+						*
+					</label>       <input type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" class="select2-input" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-owns="select2-results-62" id="s2id_autogen62_search" placeholder="">   </div>   <ul class="select2-results" role="listbox" id="select2-results-62"></ul></div><div class="select2-drop select2-display-none select2-with-searchbox select2-drop-active" style="display: none; left: 582px; width: 522px; top: 806px; bottom: auto;">   <div class="select2-search">       <label for="s2id_autogen63_search" class="select2-offscreen">
+						Frequency
+						*
+					</label>       <input type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" class="select2-input" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-owns="select2-results-63" id="s2id_autogen63_search" placeholder="">   </div>   <ul class="select2-results" role="listbox" id="select2-results-63"></ul></div><div id="select2-drop-mask" class="select2-drop-mask" style="display: none;"></div><div class="select2-drop select2-display-none select2-with-searchbox select2-drop-active" style="display: none; left: 30px; width: 522px; top: 911px; bottom: auto;">   <div class="select2-search">       <label for="s2id_autogen65_search" class="select2-offscreen">Location
+						*
+					</label>       <input type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" class="select2-input" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-owns="select2-results-65" id="s2id_autogen65_search" placeholder="">   </div>   <ul class="select2-results" role="listbox" id="select2-results-65"></ul></div><div id="EdpuzzleScreenRecorderForegroundApp"><style>@import url('chrome-extension://oligonmocnihangdjlloenpndnniikol/screen_recorder/styles/font_faces.css');</style><div><template shadowrootmode="open"><link type="text/css" rel="stylesheet" href="chrome-extension://oligonmocnihangdjlloenpndnniikol/screen_recorder/styles/foreground.css"></template></div></div><span role="status" aria-live="polite" class="select2-hidden-accessible"></span><textarea aria-hidden="true" tabindex="-1" style="position: absolute; inset: -999px auto auto 0px; overflow: hidden; box-sizing: content-box; padding: 0px; overflow-wrap: break-word; border: 0px; font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; font-style: normal; letter-spacing: normal; line-height: 21px; text-transform: none; word-spacing: 0px; text-indent: 0px; min-height: 0px !important; height: 0px !important; width: 1048px;"></textarea><textarea aria-hidden="true" tabindex="-1" style="position: absolute; inset: -999px auto auto 0px; overflow: hidden; box-sizing: content-box; padding: 0px; overflow-wrap: break-word; border: 0px; font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; font-style: normal; letter-spacing: normal; line-height: 21px; text-transform: none; word-spacing: 0px; text-indent: 0px; min-height: 0px !important; height: 0px !important; width: 1048px;"></textarea><textarea aria-hidden="true" tabindex="-1" style="position: absolute; inset: -999px auto auto 0px; overflow: hidden; box-sizing: content-box; padding: 0px; overflow-wrap: break-word; border: 0px; font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; font-style: normal; letter-spacing: normal; line-height: 21px; text-transform: none; word-spacing: 0px; text-indent: 0px; min-height: 0px !important; height: 0px !important; width: 1048px;"></textarea><textarea aria-hidden="true" tabindex="-1" style="position: absolute; inset: -999px auto auto 0px; overflow: hidden; box-sizing: content-box; padding: 0px; overflow-wrap: break-word; border: 0px; font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; font-style: normal; letter-spacing: normal; line-height: 21px; text-transform: none; word-spacing: 0px; text-indent: 0px; min-height: 0px !important; height: 0px !important; width: 1048px;"></textarea><textarea aria-hidden="true" tabindex="-1" style="position: absolute; inset: -999px auto auto 0px; overflow: hidden; box-sizing: content-box; padding: 0px; overflow-wrap: break-word; border: 0px; font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; font-style: normal; letter-spacing: normal; line-height: 21px; text-transform: none; word-spacing: 0px; text-indent: 0px; min-height: 0px !important; height: 0px !important; width: 1048px;"></textarea><textarea aria-hidden="true" tabindex="-1" style="position: absolute; inset: -999px auto auto 0px; overflow: hidden; box-sizing: content-box; padding: 0px; overflow-wrap: break-word; border: 0px; font-family: &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; font-style: normal; letter-spacing: normal; line-height: 21px; text-transform: none; word-spacing: 0px; text-indent: 0px; min-height: 0px !important; height: 0px !important; width: 1048px;"></textarea></body></html>

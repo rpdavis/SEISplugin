@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+    
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    
+    .gender-section {
+      margin-bottom: 20px;
+      padding: 15px;
+      background: #f5f5f5;
+      border-radius: 8px;
+    }
+    
+    .gender-section h3 {
+      margin-top: 0;
+      color: #4CAF50;
+    }
+    
+    .gender-options {
+      display: flex;
+      gap: 15px;
+    }
+    
+    .gender-options label {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+    
+    .gender-options input[type="radio"] {
+      margin-right: 5px;
+    }
+    
+    .instructions {
+      background: #e3f2fd;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      border-left: 4px solid #2196F3;
+    }
+    
+    .instructions h3 {
+      margin-top: 0;
+      color: #1976D2;
+    }
+    
+    .instructions ol {
+      margin: 10px 0;
+      padding-left: 20px;
+    }
+    
+    .instructions li {
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+    
+    .custom-templates {
+      margin-top: 20px;
+      padding: 15px;
+      background: #fff3e0;
+      border-radius: 8px;
+      border-left: 4px solid #FF9800;
+    }
+    
+    .custom-templates h3 {
+      margin-top: 0;
+      color: #F57C00;
+    }
+    
+    .template-count {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+    
+    .clear-templates {
+      background: #f44336;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    
+    .clear-templates:hover {
+      background: #d32f2f;
+    }
+    
+    .status {
+      text-align: center;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    
+    .status.success {
+      background: #c8e6c9;
+      color: #2e7d32;
+    }
+    
+    .status.error {
+      background: #ffcdd2;
+      color: #c62828;
+    }
+    
+    .version {
+      text-align: center;
+      font-size: 12px;
+      color: #999;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2>📝 SEIS IEP Assistant</h2>
+  </div>
+  
+  <div class="gender-section">
+    <h3>Student Gender</h3>
+    <div class="gender-options">
+      <label>
+        <input type="radio" name="gender" value="male" id="male-radio"> Male
+      </label>
+      <label>
+        <input type="radio" name="gender" value="female" id="female-radio"> Female
+      </label>
+    </div>
+  </div>
+  
+  <div class="instructions">
+    <h3>How to Use</h3>
+    <ol>
+      <li>Select the student's gender above</li>
+      <li>Go to your SEIS IEP form</li>
+      <li>Click on any text field in the form</li>
+      <li>Click the green 📝 button that appears on the page</li>
+      <li>Select a template section to insert</li>
+    </ol>
+    <p><strong>Tip:</strong> You can save your own custom templates by typing text in a field and clicking "Save Current Field" in the template panel.</p>
+  </div>
+  
+  <div class="custom-templates">
+    <h3>Custom Templates</h3>
+    <div class="template-count" id="template-count">Loading...</div>
+    <button class="clear-templates" id="clear-templates">Clear All Custom Templates</button>
+  </div>
+  
+  <div id="status" class="status" style="display: none;"></div>
+  
+  <div class="version">
+    Version 1.0
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

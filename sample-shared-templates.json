@@ -1,0 +1,66 @@
+{
+  "templates": {
+    "Math Computation Goals": {
+      "content": "NAME will improve math computation skills by solving multi-step word problems involving addition, subtraction, multiplication, and division with 80% accuracy over 3 consecutive trials as measured by weekly assessments.",
+      "author": "Ms. Johnson",
+      "date": "2024-01-15",
+      "category": "Math"
+    },
+    "Reading Comprehension": {
+      "content": "NAME will demonstrate reading comprehension by answering literal and inferential questions about grade-level text with 75% accuracy as measured by monthly reading assessments and classroom observations.",
+      "author": "Mr. Smith", 
+      "date": "2024-01-20",
+      "category": "Reading"
+    },
+    "Behavior Support Plan": {
+      "content": "NAME will demonstrate appropriate classroom behavior by following teacher directions within 10 seconds and staying on task for 15-minute intervals with 80% accuracy over 3 consecutive weeks as measured by daily behavior tracking sheets.",
+      "author": "Ms. Davis",
+      "date": "2024-01-22",
+      "category": "Behavior"
+    },
+    "Communication Goals": {
+      "content": "NAME will use functional communication to request help, express needs, and participate in conversations with peers and adults using complete sentences 4 out of 5 opportunities as measured by speech-language pathologist observations.",
+      "author": "Speech Therapist",
+      "date": "2024-01-25",
+      "category": "Communication"
+    },
+    "Writing Expression": {
+      "content": "NAME will produce written work including a topic sentence, 3 supporting details, and a conclusion sentence with 70% accuracy when given a writing prompt as measured by monthly writing samples.",
+      "author": "Ms. Rodriguez",
+      "date": "2024-01-28",
+      "category": "Writing"
+    },
+    "Social Skills": {
+      "content": "NAME will demonstrate appropriate social skills by initiating conversations, taking turns, and responding appropriately to peers during structured and unstructured activities with 75% accuracy as measured by weekly social skills assessments.",
+      "author": "School Counselor",
+      "date": "2024-01-30",
+      "category": "Social"
+    },
+    "Executive Functioning": {
+      "content": "NAME will demonstrate improved executive functioning skills by organizing materials, following multi-step directions, and completing assignments within given time limits with 70% accuracy as measured by teacher observations and work completion data.",
+      "author": "Special Education Teacher",
+      "date": "2024-02-01",
+      "category": "Executive Function"
+    },
+    "Transition Goals": {
+      "content": "NAME will demonstrate transition skills by independently moving between activities, following classroom routines, and adapting to schedule changes with minimal adult prompting 4 out of 5 opportunities as measured by daily transition logs.",
+      "author": "Ms. Thompson",
+      "date": "2024-02-05",
+      "category": "Transition"
+    },
+    "7th Grade Reading Goal": {
+      "content": "Goal Description:\nCiting Textual Evidence to Support a Claim\n\nArea of need:\nWriting\n\nGoal:\nBy DATE, after a shared reading and annotation of the text, NAME will use a graphic organizer to write a paragraph that includes a topic sentence (claim it) and (1) relevant quotation or textual evidence that develops the topic (Cite it), and an explanation of how the evidence supports the claim (Comment on it) scoring a 3 on a 4 point rubric (Grade B equivalent) to be measured by assessments or student work samples on at least (2 out of 3) progress monitoring assessments.\n\nEnables student to be involved/progress in general curriculum/state standard:\nRI.7.10 Read and comprehend literary nonfiction at the high end of the grades 6-8 text complexity band independently and proficiently.\n\nPerson(s) Responsible:\nRSP Teacher or Special Education Teacher",
+      "author": "7th Grade Team",
+      "date": "2024-02-06",
+      "category": "Goals"
+    },
+    "7th Grade Math Goal": {
+      "content": "Goal Description:\nSolve Linear Equations in One Variable\n\nArea of need:\nMathematics\n\nGoal:\nBy DATE, given a single variable, multi-step linear equation with rational coefficients, NAME will solve for the variable by using properties of operations (e.g., distributive property, inverse properties), for (4 out of 5) equations, on (2 out of 3) progress monitoring assessments.\n\nEnables student to be involved/progress in general curriculum/state standard:\nGenerate and solve equations (7.EE.B.4)\n\nPerson(s) Responsible:\nRSP Teacher or Special Education Teacher",
+      "author": "Math Department",
+      "date": "2024-02-06",
+      "category": "Goals"
+    }
+  },
+  "lastUpdated": "2024-02-05T10:30:00Z",
+  "version": "2.0"
+}

@@ -1,0 +1,395 @@
+/* Styles for SEIS IEP Template Assistant */
+
+#seis-template-panel {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif !important;
+  line-height: 1.4 !important;
+}
+
+#seis-template-panel .template-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 10px;
+}
+
+#seis-template-panel .template-header h3 {
+  margin: 0;
+  color: #4CAF50;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#seis-template-panel #close-panel {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#seis-template-panel #close-panel:hover {
+  background: #d32f2f;
+}
+
+#seis-template-panel .gender-selector {
+  margin-bottom: 20px;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  border-left: 4px solid #4CAF50;
+}
+
+#seis-template-panel .gender-selector label {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+#seis-template-panel .gender-selector input[type="radio"] {
+  margin-right: 6px;
+  transform: scale(1.1);
+}
+
+#seis-template-panel .template-sections {
+  margin-bottom: 20px;
+}
+
+#seis-template-panel .section-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 12px 15px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+#seis-template-panel .section-btn:hover {
+  background: #1976D2;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3);
+}
+
+#seis-template-panel .custom-template-section {
+  border-top: 2px solid #ddd;
+  padding-top: 20px;
+}
+
+#seis-template-panel .custom-template-section h4 {
+  margin: 0 0 15px 0;
+  color: #FF9800;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#seis-template-panel .custom-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+#seis-template-panel #custom-name {
+  flex: 1;
+  padding: 8px 12px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#seis-template-panel #custom-name:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+#seis-template-panel #save-custom {
+  padding: 8px 16px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+#seis-template-panel #save-custom:hover {
+  background: #45a049;
+}
+
+#seis-template-panel .custom-template-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+#seis-template-panel .custom-btn {
+  flex: 1;
+  padding: 10px 15px;
+  background: #FF9800;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+#seis-template-panel .custom-btn:hover {
+  background: #F57C00;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(255, 152, 0, 0.3);
+}
+
+#seis-template-panel .delete-custom {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#seis-template-panel .delete-custom:hover {
+  background: #d32f2f;
+}
+
+/* Scrollbar styling for the panel */
+#seis-template-panel::-webkit-scrollbar {
+  width: 8px;
+}
+
+#seis-template-panel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+#seis-template-panel::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+#seis-template-panel::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Animation for panel appearance */
+#seis-template-panel {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Highlight focused fields */
+textarea:focus,
+input[type="text"]:focus,
+input[type="textarea"]:focus {
+  box-shadow: 0 0 5px #4CAF50 !important;
+  border-color: #4CAF50 !important;
+}
+
+/* Auto-suggestion popup styles */
+#seis-auto-suggestion {
+  position: fixed;
+  background: white;
+  border: 2px solid #4CAF50;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  z-index: 10000;
+  max-width: 650px;
+  min-width: 550px;
+  width: 600px;
+  max-height: 60vh;
+  overflow-y: auto;
+  animation: slideInUp 0.3s ease-out;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif !important;
+  line-height: 1.4 !important;
+}
+
+#seis-auto-suggestion .suggestion-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#seis-auto-suggestion .suggestion-text {
+  color: #333;
+  font-size: 14px;
+}
+
+#seis-auto-suggestion .suggestion-text strong {
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+#seis-auto-suggestion .suggestion-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+#seis-auto-suggestion .use-template-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+#seis-auto-suggestion .use-template-btn:hover {
+  background: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.3);
+}
+
+#seis-auto-suggestion .dismiss-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+#seis-auto-suggestion .dismiss-btn:hover {
+  background: #d32f2f;
+}
+
+/* Animation for auto-suggestion */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Field-specific template styles */
+#seis-auto-suggestion .suggestion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+#seis-auto-suggestion .template-options {
+  margin-top: 10px;
+}
+
+#seis-auto-suggestion .template-option {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 15px;
+  background: #f9f9f9;
+  transition: all 0.2s ease;
+}
+
+#seis-auto-suggestion .template-option:hover {
+  border-color: #4CAF50;
+  background: #f0f8f0;
+}
+
+#seis-auto-suggestion .template-name {
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+#seis-auto-suggestion .template-preview {
+  font-size: 13px;
+  color: #555;
+  font-style: normal;
+  margin-bottom: 10px;
+  line-height: 1.4;
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 6px;
+  border-left: 4px solid #4CAF50;
+  max-height: 120px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+#seis-auto-suggestion .use-field-template-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+#seis-auto-suggestion .use-field-template-btn:hover {
+  background: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(76, 175, 80, 0.3);
+}
+
+#seis-auto-suggestion code {
+  background: #e8f5e9;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: monospace;
+  font-size: 12px;
+  color: #2e7d32;
+}
