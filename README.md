@@ -53,11 +53,25 @@ A Chrome extension designed to speed up the IEP process in SEIS (Special Educati
 
 ## Installation
 
-1. Download all the extension files to a folder on your computer
-2. Open Chrome and go to `chrome://extensions/`
-3. Enable "Developer mode" in the top right corner
-4. Click "Load unpacked" and select the folder containing the extension files
-5. The extension should now appear in your Chrome extensions
+### Option 1: Download from GitHub (Recommended)
+1. Go to [https://github.com/rpdavis/SEISplugin](https://github.com/rpdavis/SEISplugin)
+2. Click the green "Code" button → "Download ZIP"
+3. Extract the ZIP file to a folder on your computer
+4. Open Chrome and go to `chrome://extensions/`
+5. Enable "Developer mode" in the top right corner
+6. Click "Load unpacked" and select the extracted folder
+7. The extension should now appear in your Chrome extensions
+
+### Option 2: Clone with Git
+```bash
+git clone https://github.com/rpdavis/SEISplugin.git
+cd SEISplugin
+```
+Then follow steps 4-7 above.
+
+### Option 3: Manual File Transfer
+1. Get the plugin files from a colleague
+2. Follow steps 4-7 above
 
 ## Usage
 
